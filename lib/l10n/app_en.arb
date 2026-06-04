@@ -1,0 +1,15 @@
+{
+  "@@locale": "en",
+  "waiting":"Please wait...",
+  "theme_title":"Theme",
+  "theme_button_change": "Change Theme",
+  "theme": "Theme",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeSystem": "System",
+  "theme_slider_red": "Red",
+  "theme_slider_green": "Green",
+  "theme_slider_blue": "Blue",
+  "theme_color_harmony": "Colors Harmony",
+  "theme_color_base": "Base"
+}

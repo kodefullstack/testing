@@ -1,0 +1,15 @@
+{
+  "@@locale": "id",
+  "waiting":"Silahkan tunggu...",
+  "theme_title":"Tema",
+  "theme_button_change": "Ubah Tema",
+  "theme": "Tema",
+  "themeLight": "Terang",
+  "themeDark": "Gelap",
+  "themeSystem": "Sistem",
+  "theme_slider_red": "Merah",
+  "theme_slider_green": "Hijau",
+  "theme_slider_blue": "Biru",
+  "theme_color_harmony": "Harmoni Warna",
+  "theme_color_base": "Dasar"
+}

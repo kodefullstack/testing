@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk find *)",
+      "Bash(rtk grep *)",
+      "Bash(dart analyze *)",
+      "Bash(dart run *)",
+      "Bash(rtk read *)",
+      "Bash(fvm list *)",
+      "Bash(rtk ls *)",
+      "Bash(/home/kodefullstack/fvm/versions/stable/bin/flutter --version)",
+      "Bash(fvm use *)",
+      "Bash(fvm flutter *)",
+      "Bash(fvm remove *)",
+      "Bash(export PATH=\"$PATH:/home/kodefullstack/fvm/versions/stable/bin\")",
+      "Bash(dart --version)",
+      "mcp__plugin_claude-mem_mcp-search__search",
+      "Bash(rtk git *)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Bash(rm -rf *)",
+      "Bash(git push --force *)",
+      "Bash(secrets/*)",
+      "Bash(curl *)"
+    ]
+  }
+}
